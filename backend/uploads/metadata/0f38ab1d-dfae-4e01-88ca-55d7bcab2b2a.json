@@ -1,0 +1,28 @@
+{
+  "overlays": [
+    {
+      "type": "text",
+      "content": "heloo",
+      "x": 50,
+      "y": 50,
+      "start_time": 0,
+      "end_time": 3
+    },
+    {
+      "type": "text",
+      "content": "dDFJ",
+      "x": 50,
+      "y": 50,
+      "start_time": 0,
+      "end_time": 3
+    },
+    {
+      "type": "image",
+      "content": "WIN_20231022_10_05_37_Pro.jpg",
+      "x": 80,
+      "y": 80,
+      "start_time": 0,
+      "end_time": 5
+    }
+  ]
+}
